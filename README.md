@@ -1,4 +1,3 @@
 nparse
-======
 
-Node Parsing
+Node Parsing ezenel végleg törölve Szabadság van
